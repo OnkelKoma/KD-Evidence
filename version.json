@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "critical": false,
-  "changelog": ["Første udgivelse"]
+  "changelog": ["Rettet grå/sort skærm når scriptet starter", "Escape lukker kun laboratoriet når det er åbent"]
 }
