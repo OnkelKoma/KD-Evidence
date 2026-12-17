@@ -1,5 +1,1 @@
-{
-  "version": "1.0.1",
-  "critical": false,
-  "changelog": ["Rettet grå/sort skærm når scriptet starter", "Escape lukker kun laboratoriet når det er åbent"]
-}
+{"version":"1.0.1","changelog":["Rettet grå/sort skærm når scriptet starter","Escape lukker kun laboratoriet når det er åbent"]}
